@@ -1,0 +1,19 @@
+# Sistem Operasi
+.DS_Store
+Thumbs.db
+
+# Log
+*.log
+
+# Folder sementara
+temp/
+.tmp/
+
+# Node.js
+node_modules/
+
+# VS Code
+.vscode/
+
+# Environment
+.env

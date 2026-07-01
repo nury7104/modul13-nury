@@ -1,0 +1,125 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f2f4f8;
+    color:#333;
+
+}
+
+header{
+
+    background:#1e3a8a;
+    color:white;
+    text-align:center;
+    padding:30px;
+
+}
+
+header p{
+
+    margin-top:10px;
+
+}
+
+.container{
+
+    width:90%;
+    max-width:900px;
+    margin:auto;
+    padding:20px;
+
+}
+
+.card{
+
+    background:white;
+    margin-bottom:25px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0px 3px 10px rgba(0,0,0,.1);
+
+}
+
+.card h2{
+
+    color:#1e3a8a;
+    margin-bottom:15px;
+
+}
+
+button{
+
+    margin-top:15px;
+    padding:12px 20px;
+    border:none;
+    border-radius:6px;
+    background:#2563eb;
+    color:white;
+    cursor:pointer;
+    transition:.3s;
+
+}
+
+button:hover{
+
+    background:#1d4ed8;
+
+}
+
+ul{
+
+    margin-left:20px;
+
+}
+
+li{
+
+    margin:8px 0;
+
+}
+
+table{
+
+    width:100%;
+    border-collapse:collapse;
+
+}
+
+table th{
+
+    width:180px;
+    background:#2563eb;
+    color:white;
+    padding:10px;
+
+}
+
+table td{
+
+    padding:10px;
+    border:1px solid #ddd;
+
+}
+
+footer{
+
+    background:#1e3a8a;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+
+}
+
+.selesai{
+
+    color:green;
+    font-weight:bold;
+
+}
